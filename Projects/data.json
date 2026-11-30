@@ -1,0 +1,13 @@
+{
+  "id": 1,
+  "name": "Alice",
+  "active": true,
+  "age": 24,
+  "city": "Tokyo",
+  "hobbies": ["gaming", "music", "coding"],
+  "score": 92.5,
+  "setting": {
+    "theme": "dark",
+    "notifications": false
+  }
+}
